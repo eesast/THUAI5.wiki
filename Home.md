@@ -46,14 +46,6 @@ THUAI5 没有采取 THUAI4 中职业系统的设计，而代之以可以自定�
 
 THUAI5 采用 Git 进行源代码管理，且已经在 Github 开源。源代码链接：[https://github.com/eesast/THUAI5](https://github.com/eesast/THUAI5)  
 
-## 历届赛事
-
-历届赛事的链接如下：  
-
-+ THUAI4：[清华大学第四届人工智能挑战赛电子系赛道（队式二十二）清彩无限](https://github.com/eesast/THUAI4)  
-+ THUAI3.0：[清华大学第三届人工智能挑战赛电子系赛道（队式二十一）净土保卫战](https://github.com/eesast/THUAI3.0)  
-+ AIChallenge2：[清华大学第二届人工智能挑战赛电子系赛道（队式二十）枪林弹雨](https://github.com/eesast/AIChallenge2)  
-
 ## 开发团队
 
 [清华大学电子系学生科协（EESAST）](https://eesast.com)软件部
