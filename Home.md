@@ -56,6 +56,6 @@ THUAI5 采用 Git 进行源代码管理，且已经在 Github 开源。源代码
 
 ## 开发团队
 
-EESAST 清华大学电子系学生科协 软件部
+[清华大学电子系学生科协（EESAST）](https://eesast.com) 软件部
 
 ![EESAST](https://github.com/eesast/web/blob/master/public/favicon-32x32.png)
