@@ -29,7 +29,7 @@ THUAI5 是一项多人实时在线竞技游戏。游戏在一定程度程度借�
 游戏界面由 Unity 2D 写成。风格简洁而不失华美，简约又紧跟时代。下图为游戏截图：  
 
 </br>
-<div align="center"><img src="https://github.com/eesast/THUAI5/raw/dev/resource/main_interface.jpg" width="30%" /></div>
+<div align="center"><img src="https://raw.githubusercontent.com/eesast/THUAI5/dev/resource/main_interface.jpg" width="30%" /></div>
 <div align="center">机算挑魁游戏截图</div>
 </br>
 
@@ -50,4 +50,4 @@ THUAI5 采用 Git 进行源代码管理，且已经在 Github 开源。源代码
 
 [清华大学电子系学生科协（EESAST）](https://eesast.com)软件部
 
-![EESAST](https://github.com/eesast/web/blob/master/public/favicon-32x32.png)
+![EESAST](https://raw.githubusercontent.com/eesast/THUAI5/dev/resource/eesast_logo_32x32.png)
